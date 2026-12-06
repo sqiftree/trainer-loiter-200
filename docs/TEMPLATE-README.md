@@ -6,8 +6,8 @@ Simulator: ArduPlane SITL, Mission Planner **isi versi**
 
 ## Ringkasan hasil
 
-| Percobaan | Waktu armed sampai disarmed (detik) |
-|-----------|--------------------------------------|
+| Percobaan | Waktu armed sampai kembali di home (detik) |
+|-----------|--------------------------------------------|
 | 1 | |
 | 2 | |
 | 3 | |
@@ -19,7 +19,7 @@ Satu paragraf: apa yang akhirnya kamu pilih dan kenapa itu yang tercepat.
 
 ## Cara mengukur waktu
 
-Dari mana angkanya diambil, misalnya log telemetry Mission Planner atau DataFlash, dan baris mana yang dibaca. Sebutkan potongan yang dihitung: armed, takeoff, masuk lingkaran, keluar lingkaran, touchdown, disarm.
+Dari mana angkanya diambil, misalnya log telemetry Mission Planner atau DataFlash, dan baris mana yang dibaca. Sebutkan potongan yang dihitung: armed, takeoff, masuk lingkaran, keluar lingkaran, masuk radius 30 m home.
 
 Screenshot pendukung: `bukti/04-log-waktu.png`.
 
@@ -57,7 +57,7 @@ Caption: apa yang terlihat dan apa yang membuktikan parameter sudah masuk ke fli
 ### 2. Rencana misi di peta
 `bukti/02-plan.png`
 
-Caption: jarak loiter dari home, arah putaran, posisi pendaratan.
+Caption: jarak loiter dari home, arah putaran, titik akhir di home.
 
 ### 3. Track saat terbang
 `bukti/03-track.png`
@@ -67,7 +67,7 @@ Caption: bukti satu putaran penuh dan jalur pulang.
 ### 4. Pembacaan waktu
 `bukti/04-log-waktu.png`
 
-Caption: titik armed, titik disarm, dan selisihnya.
+Caption: titik armed, titik masuk radius home, dan selisihnya.
 
 ## Cara menjalankan ulang
 
@@ -76,7 +76,7 @@ Caption: titik armed, titik disarm, dan selisihnya.
 3. Tab PLAN, Load WP File, pilih `missions/wahana.waypoints`, lalu Write WPs.
 4. Read WPs untuk memastikan yang tersimpan sama dengan yang kamu kirim.
 5. Cek fence aktif: `FENCE_ENABLE` 1, `FENCE_RADIUS`, `FENCE_ALT_MAX`.
-6. Arm, ganti ke AUTO, dan catat waktu armed sampai disarm.
+6. Arm, ganti ke AUTO, dan catat waktu armed sampai track masuk radius 30 m home.
 7. Ulangi 3 kali, laporkan mediannya.
 
 ## Batasan dan catatan

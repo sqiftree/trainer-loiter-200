@@ -6,3 +6,6 @@ Thumbs.db
 *.BIN
 logs/
 params/dump/
+__pycache__/
+*.pyc
+.DS_Store
